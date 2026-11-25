@@ -1,7 +1,7 @@
 {
-  "id" : "app-reporting-1.6.0-SNAPSHOT.100200000012147",
+  "id" : "app-reporting-1.6.0-SNAPSHOT.100200000012164",
   "name" : "app-reporting",
-  "version" : "1.6.0-SNAPSHOT.100200000012147",
+  "version" : "1.6.0-SNAPSHOT.100200000012164",
   "description" : "Reporting app for FOLIO Sunflower",
   "modules" : [ {
     "id" : "mod-reporting-1.7.0-SNAPSHOT.227",
@@ -9,9 +9,9 @@
     "version" : "1.7.0-SNAPSHOT.227"
   } ],
   "uiModules" : [ {
-    "id" : "folio_ldp-3.3.1099000000000360",
+    "id" : "folio_ldp-3.3.1099000000000363",
     "name" : "folio_ldp",
-    "version" : "3.3.1099000000000360"
+    "version" : "3.3.1099000000000363"
   } ],
   "dependencies" : [ {
     "name" : "app-platform-minimal",
@@ -151,7 +151,7 @@
     }
   } ],
   "uiModuleDescriptors" : [ {
-    "id" : "folio_ldp-3.3.1099000000000360",
+    "id" : "folio_ldp-3.3.1099000000000363",
     "name" : "Dashboard for the Library Data Platform",
     "requires" : [ {
       "id" : "ldp-query",
@@ -244,14 +244,14 @@
     } ],
     "metadata" : {
       "stripes" : {
-        "icons" : [ {
-          "alt" : "Dashboard for the Library Data Platform",
-          "name" : "app",
-          "title" : "Reporting"
-        } ],
-        "route" : "/ldp",
         "actsAs" : [ "app", "settings" ],
-        "displayName" : "ui-ldp.meta.title"
+        "displayName" : "ui-ldp.meta.title",
+        "route" : "/ldp",
+        "icons" : [ {
+          "name" : "app",
+          "alt" : "Dashboard for the Library Data Platform",
+          "title" : "Reporting"
+        } ]
       }
     }
   } ]
