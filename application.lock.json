@@ -1,7 +1,7 @@
 {
-  "id" : "app-reporting-1.6.0-SNAPSHOT.100200000012164",
+  "id" : "app-reporting-1.6.0-SNAPSHOT.100200000012172",
   "name" : "app-reporting",
-  "version" : "1.6.0-SNAPSHOT.100200000012164",
+  "version" : "1.6.0-SNAPSHOT.100200000012172",
   "description" : "Reporting app for FOLIO Sunflower",
   "modules" : [ {
     "id" : "mod-reporting-1.7.0-SNAPSHOT.227",
@@ -9,9 +9,9 @@
     "version" : "1.7.0-SNAPSHOT.227"
   } ],
   "uiModules" : [ {
-    "id" : "folio_ldp-3.3.1099000000000363",
+    "id" : "folio_ldp-3.3.1099000000000369",
     "name" : "folio_ldp",
-    "version" : "3.3.1099000000000363"
+    "version" : "3.3.1099000000000369"
   } ],
   "dependencies" : [ {
     "name" : "app-platform-minimal",
@@ -151,7 +151,7 @@
     }
   } ],
   "uiModuleDescriptors" : [ {
-    "id" : "folio_ldp-3.3.1099000000000363",
+    "id" : "folio_ldp-3.3.1099000000000369",
     "name" : "Dashboard for the Library Data Platform",
     "requires" : [ {
       "id" : "ldp-query",
