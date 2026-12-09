@@ -1,7 +1,7 @@
 {
-  "id" : "app-reporting-1.6.0-SNAPSHOT.100200000012172",
+  "id" : "app-reporting-1.6.0-SNAPSHOT.100200000012182",
   "name" : "app-reporting",
-  "version" : "1.6.0-SNAPSHOT.100200000012172",
+  "version" : "1.6.0-SNAPSHOT.100200000012182",
   "description" : "Reporting app for FOLIO Sunflower",
   "modules" : [ {
     "id" : "mod-reporting-1.7.0-SNAPSHOT.227",
@@ -9,9 +9,9 @@
     "version" : "1.7.0-SNAPSHOT.227"
   } ],
   "uiModules" : [ {
-    "id" : "folio_ldp-3.3.1099000000000369",
+    "id" : "folio_ldp-3.3.1099000000000377",
     "name" : "folio_ldp",
-    "version" : "3.3.1099000000000369"
+    "version" : "3.3.1099000000000377"
   } ],
   "dependencies" : [ {
     "name" : "app-platform-minimal",
@@ -151,7 +151,7 @@
     }
   } ],
   "uiModuleDescriptors" : [ {
-    "id" : "folio_ldp-3.3.1099000000000369",
+    "id" : "folio_ldp-3.3.1099000000000377",
     "name" : "Dashboard for the Library Data Platform",
     "requires" : [ {
       "id" : "ldp-query",
@@ -210,6 +210,16 @@
       "replaces" : [ "ui-ldp.user" ],
       "displayName" : "Reporting: All user permissions (not admin)",
       "subPermissions" : [ "ui-ldp.query-builder.view", "ui-ldp.run-report.view" ],
+      "visible" : true
+    }, {
+      "permissionName" : "ui-ldp.info.view",
+      "displayName" : "Reporting: see administrative information",
+      "subPermissions" : [ "ldp.version.read", "ldp.updates.read", "ldp.processes.read" ],
+      "visible" : true
+    }, {
+      "permissionName" : "ui-ldp.logs.view",
+      "displayName" : "Reporting: see logs",
+      "subPermissions" : [ "ui-ldp.info.view", "ldp.log.get" ],
       "visible" : true
     }, {
       "permissionName" : "ui-ldp.all.view",
